@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Xidmətləri</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6;}
+        header {background:#007bff; color:#fff; padding:20px 0; text-align:center;}
+        nav a {color:#fff; margin:0 15px; text-decoration:none;}
+        section {padding:40px 20px;}
+        h2 {color:#007bff;}
+        .services, .portfolio {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+        .card {border:1px solid #ddd; padding:20px; border-radius:10px; width:250px; text-align:center;}
+        footer {background:#333; color:#fff; text-align:center; padding:20px;}
+        input, textarea {width:100%; padding:10px; margin:5px 0;}
+        button {padding:10px 20px; background:#007bff; color:#fff; border:none; cursor:pointer; border-radius:5px;}
+        button:hover {background:#0056b3;}
+    </style>
+</head>
+<body><header>
+    <h1>Peşəkar IT Xidmətləri</h1>
+    <nav>
+        <a href="#home">Ana səhifə</a>
+        <a href="#about">Haqqımızda</a>
+        <a href="#services">Xidmətlər</a>
+        <a href="#portfolio">Portfel</a>
+        <a href="#contact">Əlaqə</a>
+    </nav>
+</header><section id="home">
+    <h2>Xidmətlərimiz</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Kabel Çəkilişi</h3>
+            <p>LAN, elektrik və fiber-optik kabellərin quraşdırılması.</p>
+        </div>
+        <div class="card">
+            <h3>Kamera Quraşdırılması</h3>
+            <p>IP və analoq kamera sistemlərinin quraşdırılması və monitorinqi.</p>
+        </div>
+        <div class="card">
+            <h3>Server Təmiri</h3>
+            <p>Serverlərin quraşdırılması, təmiri və texniki dəstək xidməti.</p>
+        </div>
+    </div>
+</section><section id="about">
+    <h2>Haqqımızda</h2>
+    <p>Biz peşəkar IT və şəbəkə həlləri təqdim edən şirkətik. Təcrübəli komandamız sizə yüksək keyfiyyətli xidmət göstərir və problemlərinizi sürətlə həll edir.</p>
+</section><section id="services">
+    <h2>Xidmətlərimiz</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Kabel Çəkilişi</h3>
+            <p>LAN, elektrik və fiber-optik kabellərin quraşdırılması və təmiri.</p>
+        </div>
+        <div class="card">
+            <h3>Kamera Sistemləri</h3>
+            <p>IP və analoq kameraların quraşdırılması, monitorinq və texniki dəstək.</p>
+        </div>
+        <div class="card">
+            <h3>Server Təminatı</h3>
+            <p>Server quraşdırılması, təmiri, backup və texniki dəstək xidmətləri.</p>
+        </div>
+    </div>
+</section><section id="portfolio">
+    <h2>Portfel</h2>
+    <div class="portfolio">
+        <div class="card"><p>Layihə nümunəsi 1</p></div>
+        <div class="card"><p>Layihə nümunəsi 2</p></div>
+        <div class="card"><p>Layihə nümunəsi 3</p></div>
+    </div>
+</section><section id="contact">
+    <h2>Əlaqə</h2>
+    <form>
+        <input type="text" placeholder="Adınız" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Mövzu" required>
+        <textarea placeholder="Mesajınız" rows="5" required></textarea>
+        <button type="submit">Göndər</button>
+    </form>
+</section><footer>
+    <p>&copy; 2025 Peşəkar IT Xidmətləri. Bütün hüquqlar qorunur.</p>
+</footer></body>
+</html>
